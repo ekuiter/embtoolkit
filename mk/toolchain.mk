@@ -28,6 +28,9 @@ include $(EMBTK_ROOT)/mk/gmphost.mk
 #MPFR
 include $(EMBTK_ROOT)/mk/mpfrhost.mk
 
+#binutils
+include $(EMBTK_ROOT)/mk/binutils.mk
+
 #GCC
 include $(EMBTK_ROOT)/mk/gcc.mk
 
