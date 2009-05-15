@@ -34,6 +34,9 @@ include $(EMBTK_ROOT)/mk/binutils.mk
 #GCC
 include $(EMBTK_ROOT)/mk/gcc.mk
 
+#linux kernel headers
+include $(EMBTK_ROOT)/mk/kernel-headers.mk
+
 #targets
 buildtoolchain: gmphost_install mpfrhost_install binutils_install gcc1_install
 
