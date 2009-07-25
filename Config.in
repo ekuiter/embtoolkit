@@ -38,31 +38,7 @@ source "kconfig/arch-variant.kconfig"
 endmenu
 
 menu "Toolchain configuration"
-menu "EGLIBC C library"
-source "kconfig/eglibc.kconfig"
-
-endmenu
-
-menu "GCC compiler"
-source "kconfig/gcc.kconfig"
-endmenu
-
-menu "Binutils"
-source "kconfig/binutils.kconfig"
-endmenu
-
-menu "MPFR"
-source "kconfig/mpfrhost.kconfig"
-endmenu
-
-menu "GMP"
-source "kconfig/gmphost.kconfig"
-endmenu
-
-menu "Linux kernel headers"
-source "kconfig/linux.kconfig"
-endmenu
-
+source "kconfig/toolchain.kconfig"
 endmenu
 
 menu "Target build options"
