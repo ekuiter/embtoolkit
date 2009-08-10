@@ -36,7 +36,7 @@ config EMBTK_ROOTFS_HAVE_JFFS2_BLOCKSIZE
 	depends on EMBTK_ROOTFS_HAVE_JFFS2
 	help
 	 Erase block size to use in KB
-	string "Erase block size to use in KB"
-	default "512"
+	int "Erase block size to use in KB"
+	default 512
 
 endmenu
