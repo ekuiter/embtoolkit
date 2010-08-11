@@ -23,5 +23,8 @@
 # \date         July 2010
 ################################################################################
 
+#DBUS
 source packages/system/dbus/dbus.kconfig
 
+#util-linux-ng
+source packages/system/utillinuxng/utillinuxng.kconfig
