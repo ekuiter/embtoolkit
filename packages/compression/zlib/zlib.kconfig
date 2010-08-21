@@ -1,0 +1,50 @@
+################################################################################
+# Embtoolkit
+# Copyright(C) 2010 Abdoulaye Walsimou GAYE. All rights reserved.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+#
+################################################################################
+#
+# \file         zlib.kconfig
+# \brief	zlib.kconfig of Embtoolkit.
+# \author       Abdoulaye Walsimou GAYE <awg@embtoolkit.org>
+# \date         August 2010
+################################################################################
+
+config EMBTK_HAVE_ZLIB
+	bool "Have zlib in target"
+	help
+		zlib is a compression library.
+
+config EMBTK_HOST_HAVE_ZLIB
+	bool
+	help
+		build zlib for the host development machine.
+choice
+	prompt "zlib version used"
+	depends on EMBTK_HAVE_ZLIB || EMBTK_HOST_HAVE_ZLIB
+	help
+		zlib version used
+
+	config EMBTK_ZLIB_VERSION_1_2_5
+		bool "zlib-1.2.5"
+endchoice
+
+config EMBTK_ZLIB_NEED_PATCH
+	bool
+
+config EMBTK_ZLIB_VERSION_STRING
+	string
+	default "1.2.5"		if EMBTK_ZLIB_VERSION_1_2_5
