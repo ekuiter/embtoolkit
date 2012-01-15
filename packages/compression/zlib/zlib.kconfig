@@ -1,6 +1,6 @@
 ################################################################################
 # Embtoolkit
-# Copyright(C) 2010-2011 Abdoulaye Walsimou GAYE.
+# Copyright(C) 2010-2012 Abdoulaye Walsimou GAYE.
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -28,15 +28,11 @@ config EMBTK_HAVE_ZLIB
 	help
 		zlib is a compression library.
 
-config EMBTK_HOST_HAVE_ZLIB
-	bool
-	help
-		build zlib for the host development machine.
 choice
-	prompt "zlib version used"
-	depends on EMBTK_HAVE_ZLIB || EMBTK_HOST_HAVE_ZLIB
+	prompt "zlib version to use"
+	depends on EMBTK_HAVE_ZLIB
 	help
-		zlib version used
+		zlib version to use
 
 	config EMBTK_ZLIB_VERSION_1_2_5
 		bool "zlib-1.2.5"
@@ -48,20 +44,5 @@ config EMBTK_ZLIB_VERSION_STRING
 
 config EMBTK_ZLIB_NEED_PATCH
 	bool
-	select EMBTK_ZLIB_HOST_NEED_PATCH
 config EMBTK_ZLIB_NEED_AUTORECONF
-	bool
-	select EMBTK_ZLIB_HOST_NEED_AUTORECONF
-config EMBTK_ZLIB_PKG_IS_TARGZ
-	bool
-config EMBTK_ZLIB_PKG_IS_TARBZ2
-	bool
-
-config EMBTK_ZLIB_HOST_NEED_PATCH
-	bool
-config EMBTK_ZLIB_HOST_NEED_AUTORECONF
-	bool
-config EMBTK_ZLIB_HOST_PKG_IS_TARGZ
-	bool
-config EMBTK_ZLIB_HOST_PKG_IS_TARBZ2
 	bool
