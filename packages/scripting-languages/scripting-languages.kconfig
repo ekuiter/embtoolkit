@@ -23,6 +23,13 @@
 # \date         February 2010
 ################################################################################
 
+# LUA and modules
 source packages/scripting-languages/lua/lua.kconfig
+comment "------------------------------------"
+comment "---- Lua Modules"
+comment "------------------------------------"
+source packages/scripting-languages/lua-modules/luafilesystem/luafilesystem.kconfig
+
+# microperl
 source packages/scripting-languages/perl/perl.kconfig
 
