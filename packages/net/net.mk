@@ -26,3 +26,7 @@
 # Iptables
 include $(EMBTK_ROOT)/packages/net/iptables/iptables.mk
 ROOTFS_COMPONENTS-$(CONFIG_EMBTK_HAVE_IPTABLES) += iptables_install
+
+# LIBNL
+include $(EMBTK_ROOT)/packages/net/libnl/libnl.mk
+ROOTFS_COMPONENTS-$(CONFIG_EMBTK_HAVE_LIBNL) += libnl_install
