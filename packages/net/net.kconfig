@@ -29,5 +29,8 @@ source packages/net/iptables/iptables.kconfig
 # LIBNL
 source packages/net/libnl/libnl.kconfig
 
+# libpcap
+source packages/net/libpcap/libpcap.kconfig
+
 # libtirpc
 source packages/net/libtirpc/libtirpc.kconfig
