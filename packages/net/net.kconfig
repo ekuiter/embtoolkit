@@ -34,3 +34,6 @@ source packages/net/libpcap/libpcap.kconfig
 
 # libtirpc
 source packages/net/libtirpc/libtirpc.kconfig
+
+# tcpdump
+source packages/net/tcpdump/tcpdump.kconfig
