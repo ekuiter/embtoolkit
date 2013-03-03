@@ -1,6 +1,6 @@
 ################################################################################
 # Embtoolkit
-# Copyright(C) 2009-2012 Abdoulaye Walsimou GAYE.
+# Copyright(C) 2009-2013 Abdoulaye Walsimou GAYE.
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -30,6 +30,10 @@ ROOTFS_COMPONENTS-$(CONFIG_EMBTK_HAVE_LIBBSD) += libbsd_install
 #libevent
 include packages/development/libevent/libevent.mk
 ROOTFS_COMPONENTS-$(CONFIG_EMBTK_HAVE_LIBEVENT) += libevent_install
+
+# gtest
+include packages/development/gtest/gtest.mk
+ROOTFS_COMPONENTS-$(CONFIG_EMBTK_HAVE_GTEST) += gtest_install
 
 #libnih
 include packages/development/libnih/libnih.mk
