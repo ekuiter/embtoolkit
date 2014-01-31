@@ -1,6 +1,6 @@
 ################################################################################
 # Embtoolkit
-# Copyright(C) 2009-2013 Abdoulaye Walsimou GAYE.
+# Copyright(C) 2009-2014 Abdoulaye Walsimou GAYE.
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -42,3 +42,6 @@ $(call embtk_include_pkg,libsigsegv)
 
 # libunwind
 $(call embtk_include_pkg,libunwind)
+
+# popt
+$(call embtk_include_pkg,popt)
