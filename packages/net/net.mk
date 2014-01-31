@@ -37,6 +37,9 @@ $(call embtk_include_pkg,libnl)
 # libpcap
 $(call embtk_include_pkg,libpcap)
 
+# librsync
+$(call embtk_include_pkg,librsync)
+
 # libtirpc
 $(call embtk_include_pkg,libtirpc)
 
