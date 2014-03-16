@@ -27,3 +27,7 @@ embtk_pkgincdir := packages/htools
 
 # cache
 $(call embtk_include_hostpkg,ccache_host)
+
+# fakeroot
+include packages/htools/fakeroot/vars.mk
+$(call embtk_include_hostpkg,fakeroot_host)
