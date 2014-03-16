@@ -31,3 +31,7 @@ $(call embtk_include_hostpkg,ccache_host)
 # fakeroot
 include packages/htools/fakeroot/vars.mk
 $(call embtk_include_hostpkg,fakeroot_host)
+
+# pkgconf
+include packages/htools/pkgconf/vars.mk
+$(call embtk_include_hostpkg,pkgconf_host)
