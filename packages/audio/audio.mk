@@ -27,3 +27,6 @@ embtk_pkgincdir := packages/audio
 
 # libsndfile
 $(call embtk_include_pkg,libsndfile)
+
+# lv2
+$(call embtk_include_pkg,lv2)
