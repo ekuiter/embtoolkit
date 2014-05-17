@@ -46,5 +46,8 @@ ROOTFS_COMPONENTS-$(CONFIG_EMBTK_HAVE_LIBXML2) += libxml2_install
 # ncurses
 $(call embtk_include_pkg,ncurses)
 
+# serd
+$(call embtk_include_pkg,serd)
+
 # tslib
 $(call embtk_include_pkg,tslib)
