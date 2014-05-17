@@ -43,5 +43,8 @@ source packages/misc/libxml/libxml.kconfig
 # serd
 source packages/misc/serd/serd.kconfig
 
+# sord
+source packages/misc/sord/sord.kconfig
+
 # tslib
 source packages/misc/tslib/tslib.kconfig
