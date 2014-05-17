@@ -25,6 +25,9 @@
 
 embtk_pkgincdir := packages/compression
 
+# bzip2 for target
+$(call embtk_include_pkg,bzip2)
+
 # lzo for host and target
 $(call embtk_include_pkg,lzo)
 $(call embtk_include_hostpkg,lzo_host)
