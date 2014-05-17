@@ -52,5 +52,8 @@ $(call embtk_include_pkg,serd)
 # sord
 $(call embtk_include_pkg,sord)
 
+# sratom
+$(call embtk_include_pkg,sratom)
+
 # tslib
 $(call embtk_include_pkg,tslib)
