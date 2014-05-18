@@ -53,5 +53,8 @@ $(call embtk_include_pkg,libsigsegv)
 # libunwind
 $(call embtk_include_pkg,libunwind)
 
+# openblas
+$(call embtk_include_pkg,openblas)
+
 # popt
 $(call embtk_include_pkg,popt)
