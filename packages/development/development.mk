@@ -34,6 +34,9 @@ $(call embtk_include_pkg,fftw)
 # gtest
 $(call embtk_include_pkg,gtest)
 
+# gettext-intl
+$(call embtk_include_pkg,gettext-intl)
+
 # icu
 $(call embtk_include_pkg,icu)
 $(call embtk_include_hostpkg,icu_host)
