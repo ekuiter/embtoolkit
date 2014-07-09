@@ -32,6 +32,9 @@ $(call embtk_include_hostpkg,ccache_host)
 include packages/htools/fakeroot/vars.mk
 $(call embtk_include_hostpkg,fakeroot_host)
 
+# libtool
+$(call embtk_include_hostpkg,libtool_host)
+
 # mtd-utils
 $(call embtk_include_hostpkg,mtdutils_host)
 
