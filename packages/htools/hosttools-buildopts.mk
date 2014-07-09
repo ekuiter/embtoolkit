@@ -28,6 +28,9 @@ embtk_pkgincdir := packages/htools
 # autoconf
 $(call embtk_include_hostpkg,autoconf_host)
 
+# automake
+$(call embtk_include_hostpkg,automake_host)
+
 # cache
 $(call embtk_include_hostpkg,ccache_host)
 
