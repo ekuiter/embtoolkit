@@ -35,6 +35,9 @@ $(call embtk_include_hostpkg,fakeroot_host)
 # mtd-utils
 $(call embtk_include_hostpkg,mtdutils_host)
 
+# m4
+$(call embtk_include_hostpkg,m4_host)
+
 # pkgconf
 include packages/htools/pkgconf/vars.mk
 $(call embtk_include_hostpkg,pkgconf_host)
