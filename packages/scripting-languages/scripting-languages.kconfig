@@ -28,7 +28,7 @@ source packages/scripting-languages/lua/lua.kconfig
 comment "------------------------------------"
 comment "---- Lua Modules"
 comment "------------------------------------"
+source packages/scripting-languages/lua-modules/cgilua/cgilua.kconfig
+source packages/scripting-languages/lua-modules/lutok/lutok.kconfig
 source packages/scripting-languages/lua-modules/luafilesystem/luafilesystem.kconfig
 source packages/scripting-languages/lua-modules/rings/rings.kconfig
-source packages/scripting-languages/lua-modules/cgilua/cgilua.kconfig
-
