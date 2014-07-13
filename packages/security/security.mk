@@ -1,6 +1,6 @@
 ################################################################################
 # Embtoolkit
-# Copyright(C) 2010-2012 Abdoulaye Walsimou GAYE.
+# Copyright(C) 2010-2014 Abdoulaye Walsimou GAYE.
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -23,6 +23,7 @@
 # \date         February 2010
 ################################################################################
 
-# OpenSSL
-include packages/security/openssl/openssl.mk
-ROOTFS_COMPONENTS-$(CONFIG_EMBTK_HAVE_OPENSSL) += openssl_install
+embtk_pkgincdir := packages/security
+
+# LibreSSL
+$(call embtk_include_pkg,libressl)
