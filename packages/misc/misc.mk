@@ -45,6 +45,9 @@ ROOTFS_COMPONENTS-$(CONFIG_EMBTK_HAVE_LIBXML2) += libxml2_install
 # ncurses
 $(call embtk_include_pkg,ncurses)
 
+# raptor
+$(call embtk_include_pkg,raptor)
+
 # serd
 $(call embtk_include_pkg,serd)
 
