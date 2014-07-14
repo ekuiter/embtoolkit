@@ -25,6 +25,9 @@
 
 embtk_pkgincdir := packages/development
 
+# atf
+$(call embtk_include_pkg,atf)
+
 # boost
 $(call embtk_include_pkg,boost)
 
