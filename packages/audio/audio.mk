@@ -25,6 +25,9 @@
 
 embtk_pkgincdir := packages/audio
 
+# ladspa
+$(call embtk_include_pkg,ladspa)
+
 # libsndfile
 $(call embtk_include_pkg,libsndfile)
 
