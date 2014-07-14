@@ -34,11 +34,14 @@ $(call embtk_include_pkg,boost)
 # fftw
 $(call embtk_include_pkg,fftw)
 
-# gtest
-$(call embtk_include_pkg,gtest)
-
 # gettext-intl
 $(call embtk_include_pkg,gettext-intl)
+
+# glibmm
+$(call embtk_include_pkg,glibmm)
+
+# gtest
+$(call embtk_include_pkg,gtest)
 
 # icu
 $(call embtk_include_pkg,icu)
