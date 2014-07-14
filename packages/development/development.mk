@@ -53,6 +53,9 @@ $(call embtk_include_pkg,libevent)
 # libnih
 $(call embtk_include_pkg,libnih)
 
+# libsigc++
+$(call embtk_include_pkg,libsigcpp)
+
 # libsigsegv
 $(call embtk_include_pkg,libsigsegv)
 
