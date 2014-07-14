@@ -28,5 +28,8 @@ embtk_pkgincdir := packages/textproc
 # libxml2
 $(call embtk_include_pkg,libxml2)
 
+# lrdf
+$(call embtk_include_pkg,lrdf)
+
 # raptor
 $(call embtk_include_pkg,raptor)
