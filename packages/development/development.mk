@@ -47,6 +47,9 @@ $(call embtk_include_pkg,gtest)
 $(call embtk_include_pkg,icu)
 $(call embtk_include_hostpkg,icu_host)
 
+# kyua-testers
+$(call embtk_include_pkg,kyua-testers)
+
 # libbsd
 $(call embtk_include_pkg,libbsd)
 
