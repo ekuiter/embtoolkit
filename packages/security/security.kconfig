@@ -23,5 +23,8 @@
 # \date         February 2010
 ################################################################################
 
+# Dropbear
+source packages/security/dropbear/dropbear.kconfig
+
 # LibreSSL
 source packages/security/libressl/libressl.kconfig

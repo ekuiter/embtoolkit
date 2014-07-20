@@ -25,5 +25,8 @@
 
 embtk_pkgincdir := packages/security
 
+# Dropbear
+$(call embtk_include_pkg,dropbear)
+
 # LibreSSL
 $(call embtk_include_pkg,libressl)
