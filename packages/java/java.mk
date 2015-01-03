@@ -27,3 +27,6 @@ embtk_pkgincdir := packages/java
 
 # gnu classpath
 $(call embtk_include_pkg,classpath)
+
+# jamvm
+$(call embtk_include_pkg,jamvm)
