@@ -1,0 +1,14 @@
+.config
+.config.old
+.fakeroot*
+.ccache
+**.DS_Store
+build/
+dl/*.bz2
+dl/*.gz
+dl/*.patch
+dl/*.xz
+generated/
+host-tools-*
+tools-*
+sysroot-*
